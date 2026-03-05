@@ -1,0 +1,29 @@
+{
+  "name": "openid",
+  "namespace": "gk",
+  "version": "0.1.0",
+  "type": "header-only",
+  "include": "include",
+  "license": "MIT",
+  "description": "Minimal header-only OpenID Connect utilities for verifying ID tokens and handling basic OIDC flows.",
+  "keywords": [
+    "openid",
+    "oidc",
+    "openid-connect",
+    "identity",
+    "authentication",
+    "id-token",
+    "jwt",
+    "security",
+    "cpp",
+    "header-only",
+    "vix"
+  ],
+  "repository": "https://github.com/Gaspardkirira/openid",
+  "authors": [
+    {
+      "name": "Gaspard Kirira",
+      "github": "Gaspardkirira"
+    }
+  ]
+}
